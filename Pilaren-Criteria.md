@@ -1,0 +1,15 @@
+# Pilaren Criteria
+
+| Pilaar  | Criteria           | Manier van uitvoeren |
+|---------|------------------|--------------------|
+| Web     | Accessibility     | Tijdens het bouwen van de applicatie rekening houden wanneer je welke h tags gebruikt en het testen met een screenreader. |
+| Web     | End-To-End Testen | Eerst een testplan met testscenario’s op zetten en daarmee de echte end-to-end testen controleren. En aan het einde een test rapport maken met verbeter voorstellen. |
+| Web     | Responsive App    | Als eerst het op mobiel werkend maken en daarna op desktop. Hiervoor kunnen we de MobileView extensie gebruiken in vscode, dan zien we in de workspace onze mobile view van de appplicatie. |
+| Web     | Web Framewrok     | Vue.js omgeving klaarzetten en installeren, daarna basis integratie met de backend erin zetten voor we aan het werk gaan. Denk ook aan front-end validatie van bijvoorbeeld invoeren. |
+| Web     | CSS Framework     | Tailwind gebruiken om components te stylen in Vue js. Soms nog steeds vanilla css op veel gebruikte tags die geen components zijn. |
+| Backend | MVC Framework (dubbele punten) | Het gebruiken van laravel als mvc frameworks daarmee gebruiken we het api template zodat we gelijk kunnen starten. |
+| Backend | API-Design        | We ontwerpen en bedenken de endpoints en daarin de acties die moeten gebeuren we halen uit resources welke endpoints er moeten komen. |
+| Backend | API-Testing       | Api testing gebruiken we swagger reflect waarmee we endpoints gaan testen of die werken daarmee testen we al end-to-end. |
+| Backend | Secure Coding     | Voor de app gaan we secure coding principes toepassen dit gaan we doen door goede authentication principes toe te passen in csrf en ook xss. |
+| Backend | Normaliseren van data | Het maken van een database diagram en het goed beveiligen van data door alleen data te delen die een bepaalde gebruiker mag zien. |
+| Software | OOP gestructureerde code | Door het mvc model maken we onze code oop gestructureerd we maken gebruik van classes als principe van models de models krijgen een identiteit en ook acties die kunnen worden uitgevoerd en ook bij controllers gebruiken we oop principes. |
