@@ -2,12 +2,12 @@
 
 ## Inhoudsopgave
 - [Groepssamenstelling](#Groepssamenstelling)
-- [Tech Stack]
-- [Pilaren Criteria]
-- [Eisen GeoProfs BV]
-- [Vragen voor productowner GeoProfs BV]
-- [Abuse cases]
-- [Dataflowdiagramen]
+- [Tech Stack](#Stack)
+- [Pilaren Criteria](#[Pilaren Criteria)
+- [Eisen GeoProfs BV](#Eisen GeoProfs BV)
+- [Vragen voor productowner GeoProfs BV](#Vragen voor productowner GeoProfs BV)
+- [Abuse cases](#Abuse cases)
+- [Dataflowdiagramen](#Dataflowdiagramen)
 
 ## Groepssamenstelling
 **Stijn Janssen:**
