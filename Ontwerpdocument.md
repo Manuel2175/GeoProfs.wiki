@@ -2,8 +2,8 @@
 
 ## Inhoudsopgave
 - [Groepssamenstelling](#Groepssamenstelling)
-- [Tech Stack](#Stack)
-- [Pilaren Criteria](#[Pilaren Criteria)
+- [Tech Stack](#Tech)
+- [Pilaren Criteria](#Pilaren)
 - [Eisen GeoProfs BV](#Eisen GeoProfs BV)
 - [Vragen voor productowner GeoProfs BV](#Vragen voor productowner GeoProfs BV)
 - [Abuse cases](#Abuse cases)
