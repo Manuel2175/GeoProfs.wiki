@@ -1,7 +1,7 @@
 # Project Opzet
 
 ## Inhoudsopgave
-- [Groepssamenstelling]
+- [Groepssamenstelling](#Groepssamenstelling)
 - [Tech Stack]
 - [Pilaren Criteria]
 - [Eisen GeoProfs BV]
