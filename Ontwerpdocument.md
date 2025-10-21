@@ -54,3 +54,12 @@
 | Backend | Secure Coding     | Voor de app gaan we secure coding principes toepassen dit gaan we doen door goede authentication principes toe te passen in csrf en ook xss. |
 | Backend | Normaliseren van data | Het maken van een database diagram en het goed beveiligen van data door alleen data te delen die een bepaalde gebruiker mag zien. |
 | Software | OOP gestructureerde code | Door het mvc model maken we onze code oop gestructureerd we maken gebruik van classes als principe van models de models krijgen een identiteit en ook acties die kunnen worden uitgevoerd en ook bij controllers gebruiken we oop principes. |
+
+
+# Abuse cases
+
+**Inlog abuse case**
+<img width="939" height="730" alt="image" src="https://github.com/user-attachments/assets/3f9642d7-aecf-402b-bb7c-834aa77e5b55" />
+
+**Abuse case verlof aanvragen:**
+<img width="939" height="702" alt="image" src="https://github.com/user-attachments/assets/7a84bfc3-cdcb-4c66-a202-1adb31adf91f" />
