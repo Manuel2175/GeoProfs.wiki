@@ -1,15 +1,15 @@
 # Project Opzet
 
 ## Inhoudsopgave
-- [Groepssamenstelling](./Groepssamenstelling)
-- [Tech Stack](./Tech-Stack)
-- [Pilaren Criteria](./Pilaren-Criteria)
-- [Eisen GeoProfs BV](./Eisen-GeoProfs-BV)
-- [Vragen voor productowner GeoProfs BV](./Vragen-voor-productowner-GeoProfs-BV)
-- [Abuse cases](./Abuse-cases)
-- [Dataflowdiagramen](./Dataflowdiagramen)
-# Groepssamenstelling
+- [Groepssamenstelling]
+- [Tech Stack]
+- [Pilaren Criteria]
+- [Eisen GeoProfs BV]
+- [Vragen voor productowner GeoProfs BV]
+- [Abuse cases]
+- [Dataflowdiagramen]
 
+## Groepssamenstelling
 **Stijn Janssen:**
 1. MVC Framework (dubbele punten)
 2. API design
@@ -69,7 +69,7 @@ dataflow verlofaanvragen:
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/4209c9f5-b8ca-4ff8-8cba-4deb89e09017" />
 
 
-# Tech Stack
+## Tech Stack
 
 **Trello – Planning**
 We hebben gekozen om een trello bord te maken in Github met de scrum methode, om zo duidelijk te hebben wat de specifieke eisen zijn, waar we mee bezig zijn, wat we gedaan hebben en wat nog gedaan moet worden.
