@@ -4,9 +4,9 @@
 - [Groepssamenstelling](#Groepssamenstelling)
 - [Tech Stack](#Tech)
 - [Pilaren Criteria](#Pilaren)
-- [Eisen GeoProfs BV](#Eisen GeoProfs BV)
-- [Vragen voor productowner GeoProfs BV](#Vragen voor productowner GeoProfs BV)
-- [Abuse cases](#Abuse cases)
+- [Eisen GeoProfs BV](#Eisen)
+- [Vragen voor productowner GeoProfs BV](#Vragen)
+- [Abuse cases](#Abuse)
 - [Dataflowdiagramen](#Dataflowdiagramen)
 
 ## Groepssamenstelling
