@@ -39,7 +39,7 @@
 5. CSS Framework
 
 
-# Pilaren Criteria
+## Pilaren Criteria
 
 | Pilaar  | Criteria           | Manier van uitvoeren |
 |---------|------------------|--------------------|
@@ -56,7 +56,7 @@
 | Software | OOP gestructureerde code | Door het mvc model maken we onze code oop gestructureerd we maken gebruik van classes als principe van models de models krijgen een identiteit en ook acties die kunnen worden uitgevoerd en ook bij controllers gebruiken we oop principes. |
 
 
-# Abuse cases
+## Abuse cases
 
 **Inlog abuse case**
 <img width="939" height="730" alt="image" src="https://github.com/user-attachments/assets/3f9642d7-aecf-402b-bb7c-834aa77e5b55" />
@@ -132,7 +132,7 @@ Elke feature moet af zijn en getest zijn voordat je een pull request mag maken, 
 - Swagger goed documenteren en uitproberen endpoints
 
 
-# Vragen voor productowner GeoProfs BV
+## Vragen voor productowner GeoProfs BV
 
 - Welke tool kan je het beste gebruiken voor api design?  
 - Is er een design dat je moet volgen of moeten we die zelf maken?  
@@ -142,7 +142,7 @@ Elke feature moet af zijn en getest zijn voordat je een pull request mag maken, 
 - Aangeven dat Angelo vaak afwezig is
 
 
-# Eisen GeoProfs BV
+## Eisen GeoProfs BV
 
 **Werknemer:**  
 - Als werknemer wil ik de verlofplanning van mijn eigen afdeling kunnen bekijken, zodat ik rekening kan houden met de planning van mijn collega’s.  
