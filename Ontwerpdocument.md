@@ -64,6 +64,9 @@
 **Abuse case verlof aanvragen:**
 <img width="939" height="702" alt="image" src="https://github.com/user-attachments/assets/7a84bfc3-cdcb-4c66-a202-1adb31adf91f" />
 
+**Abuse case rollen:**
+<img width="1420" height="820" alt="Abuse Case Rollen" src="https://github.com/user-attachments/assets/9b51d104-0394-4b43-89c5-13a46b5c61de" />
+
 Dataflowdiagrammen:
 dataflow verlofaanvragen:
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/4209c9f5-b8ca-4ff8-8cba-4deb89e09017" />
