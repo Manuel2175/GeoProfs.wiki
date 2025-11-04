@@ -1,82 +1,113 @@
 # API Ontwerpdocument
 
 ## Inhoud
-1. Endpoints  
-2. Sprint 1 – Basis Login  
-3. Sprint 2 – Verlofaanvragen  
-4. Data Modeling  
+- [Endpoints](#endpoints)
+  - [Sprint 1 – Basis Login](#sprint-1--basis-login)
+  - [Sprint 2 – Verlofaanvragen en Reden Aanvraag Verlof](#sprint-2--verlofaanvragen-en-reden-aanvraag-verlof)
+  - [User Stories](#user-stories)
+  - [Sprint 3](#sprint-3)
+- [Data Modeling](#data-modeling)
+- [Middleware’s](#middlewares)
+  - [Eigen Middleware’s](#eigen-middlewares)
+  - [Gebruikte Middleware’s](#gebruikte-middlewares)
 
 ---
 
-## 1. Endpoints
-
+## Endpoints
 De endpoints zijn cruciaal voor de API.  
-Voor elke sprint zijn specifieke endpoints ontworpen met een beschrijving en HTTP-methode.
+Bij iedere sprint hebben we endpoints bedacht; deze hebben een beschrijving en een HTTP-method.
 
 ---
 
 ### Sprint 1 – Basis Login
 
-| Methode | Route | Beschrijving |
-|----------|--------|--------------|
-| **POST** | `/auth/request` | Authenticeer gebruiker |
-| **DELETE** | `/auth/request` | Verwijder geauthenticeerde sessie |
-| **GET** | `/auth/request` | Verkrijg informatie van geauthenticeerde gebruiker |
+| Method | Route | Beschrijving |
+|:--------|:------|:--------------|
+| **POST** | `/auth/request` | Authenticate user |
+| **DELETE** | `/auth/request` | Destroy authenticated session |
+| **GET** | `/auth/request` | Verkrijgen authenticated user |
 
 ---
 
-### Sprint 2 – Verlofaanvragen
+### Sprint 2 – Verlofaanvragen en Reden Aanvraag Verlof
 
-*(Nog in te vullen – beschrijf endpoints voor het aanvragen, bekijken en goedkeuren van verlofaanvragen)*
-
-| Methode | Route | Beschrijving |
-|----------|--------|--------------|
-| **POST** | `/leave/request` | Maak een nieuwe verlofaanvraag aan |
-| **GET** | `/leave/requests` | Haal alle verlofaanvragen van een gebruiker op |
-| **GET** | `/leave/request/{id}` | Bekijk details van één specifieke verlofaanvraag |
-| **PUT** | `/leave/request/{id}` | Werk een bestaande verlofaanvraag bij |
-| **DELETE** | `/leave/request/{id}` | Verwijder een verlofaanvraag |
+| Method | Route | Beschrijving |
+|:--------|:------|:--------------|
+| **POST** | `/user/{user}/verlofaanvraag` | Aanvragen verlof |
+| **GET** | `/user/{user}/verlofaanvraag` | Verkrijgen aanvragen, goedkeuringen en afwijzingen van een user |
+| **GET** | `/user/{user}/verlofaanvraag/{verlofaanvraag}` | Verkrijgen specifieke verlofaanvraag van gebruiker, inclusief status |
 
 ---
 
-## 2. Data Modeling
+## User Stories
 
-Hieronder wordt het datamodel weergegeven dat gebruikt wordt voor de API.
+### User Story 1
+**Als gebruiker wil ik een specifieke rol toegewezen krijgen, zodat ik alleen zie en kan wat voor mij van toepassing is.**
 
-### Entiteiten
-
-#### **User**
-| Veld | Type | Beschrijving |
-|------|------|---------------|
-| `id` | Integer | Unieke identificatie van de gebruiker |
-| `name` | String | Naam van de gebruiker |
-| `email` | String | E-mailadres van de gebruiker |
-| `password` | String | Versleuteld wachtwoord |
-| `role` | String | Rol van de gebruiker (bijv. admin, medewerker) |
-
-#### **LeaveRequest**
-| Veld | Type | Beschrijving |
-|------|------|---------------|
-| `id` | Integer | Unieke ID van de aanvraag |
-| `user_id` | Integer | Verwijzing naar de gebruiker |
-| `reason` | String | Reden van de verlofaanvraag |
-| `start_date` | Date | Startdatum van het verlof |
-| `end_date` | Date | Einddatum van het verlof |
-| `status` | String | Status van de aanvraag (pending, approved, rejected) |
-| `created_at` | Timestamp | Datum waarop de aanvraag is gemaakt |
-| `updated_at` | Timestamp | Laatste wijziging van de aanvraag |
+| Method | Route | Beschrijving |
+|:--------|:------|:--------------|
+| **GET** | `/user` | Verkrijgen gebruikers met desbetreffende informatie |
 
 ---
 
-### Relaties
-- **Een gebruiker** kan meerdere **verlofaanvragen** hebben.  
-  → *User (1) hasMany Verlofaanvragen*
-  → *Verlofaanvraag (1) belongsTo User*
+### User Story 2
+**Als manager wil ik verlofaanvragen van mijn teamleden kunnen inzien en beoordelen, zodat ik deze kan goedkeuren of afwijzen.**
+
+| Method | Route | Beschrijving |
+|:--------|:------|:--------------|
+| **GET** | `/user/{user}` | Verkrijgen personeelsgegevens van specifieke gebruiker |
+| **PUT** | `/user/{user}/verlofaanvraag/{verlofaanvraag}/reject` | Afkeuren verlofaanvraag en veranderen status naar afgekeurd |
+| **PUT** | `/user/{user}/verlofaanvraag/{verlofaanvraag}/approve` | Goedkeuren verlofaanvraag en veranderen status naar goedgekeurd |
 
 ---
 
-## 3. Opmerkingen
-- API-authenticatie verloopt via sessie of token (afhankelijk van implementatie).  
-- Verdere endpoints (zoals adminbeheer of rapportages) kunnen in latere sprints toegevoegd worden.
+## Data Modeling
+
+De volgende diagram toont de datamodellen en hun relatie:
+
+**Relatie:**  
+Een *Verlofaanvraag* **behoort toe aan** één *User* (BelongsTo-relatie).
+
+---
+
+### **Tabel: User**
+
+| Kolom | Type | Omschrijving |
+|:--------|:------|:--------------|
+| **id** | pk | Primaire sleutel |
+| **voornaam** | String | Voornaam van de gebruiker |
+| **achternaam** | String | Achternaam van de gebruiker |
+| **verlofSaldo** | int | Aantal verlofdagen beschikbaar |
+| **wachtwoord** | String | Wachtwoord van de gebruiker |
+| **rol** | String | Rol van de gebruiker (bijv. admin, HR, manager, medewerker) |
+
+---
+
+### **Tabel: Verlofaanvraag**
+
+| Kolom | Type | Omschrijving |
+|:--------|:------|:--------------|
+| **id** | pk | Primaire sleutel |
+| **userId** | fk | Verwijst naar `User.id` |
+| **reden** | varchar(255) | Reden van de verlofaanvraag |
+| **startdatum** | date | Startdatum van het verlof |
+| **einddatum** | date | Einddatum van het verlof |
+| **status** | enum | Status van de aanvraag (bijv. aangevraagd, goedgekeurd, afgekeurd) |
+| **afkeuringsreden** | varchar(255) | Optionele reden bij afkeuring |
+
+---
+
+## Middleware’s
+
+### Eigen Middleware’s
+
+| Naam | Beschrijving | Error(s) | Condities | Acties |
+|:------|:--------------|:-----------|:-------------|:------------|
+| **checkRole** | Gebruiker wordt gecontroleerd of hij/zij een rol heeft (admin, HR, manager) | Restricted access error | 1. Gebruiker moet authenticated zijn.<br>2. Gebruiker moet rol (admin, HR, manager) hebben. | Gebruiker krijgt desbetreffende route niet te zien zodra één of meerdere condities niet kloppen. |
+
+---
+
+### Gebruikte Middleware’s
+- **auth:sanctum** → Voor beveiligde, geauthenticeerde pagina’s.
 
 ---
