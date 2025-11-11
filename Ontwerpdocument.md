@@ -71,6 +71,8 @@ Dataflowdiagrammen:
 dataflow verlofaanvragen:
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/4209c9f5-b8ca-4ff8-8cba-4deb89e09017" />
 
+**Dataflow Diagram verlof goedkeuren/afkeuren als manager**
+<img width="1491" height="756" alt="Goedkeuren_Afkeuren Manager" src="https://github.com/user-attachments/assets/abcf7da0-1c19-4c10-98e6-3b9b90d3644b" />
 
 ## Wireframes
 
