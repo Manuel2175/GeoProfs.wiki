@@ -20,7 +20,7 @@ Bij iedere sprint hebben we endpoints bedacht; deze hebben een beschrijving en e
 ---
 
 ### Sprint 1 – Basis Login
-
+Deze endpoints zijn gemaakt om een veilig en goed inlogproces te creëren doormiddel van sanctum tokens is de inlog gemaakt om te werken met sessies waardoor het veilig is. De 3 routes die gemaakt zijn het aanmaken van de sessie , verwijderen en verkijgen van auth user
 | Method | Route | Beschrijving |
 |:--------|:------|:--------------|
 | **POST** | `/auth/request` | Authenticate user |
@@ -30,7 +30,7 @@ Bij iedere sprint hebben we endpoints bedacht; deze hebben een beschrijving en e
 ---
 
 ### Sprint 2 – Verlofaanvragen en Reden Aanvraag Verlof
-
+Deze endpoints zijn gemaakt om verlof aan te vragen en de aanvragen te verkrijgen ook een specifieke verkrijg je hierbij
 | Method | Route | Beschrijving |
 |:--------|:------|:--------------|
 | **POST** | `/user/{user}/verlofaanvraag` | Aanvragen verlof |
