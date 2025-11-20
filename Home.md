@@ -1,1 +1,1 @@
-Welcome to the GeoProfs wiki!
+Welcome bij de geoprofs wiki klik op de sidebar om het ontwerpdocument te bekijken
