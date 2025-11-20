@@ -58,7 +58,7 @@
 
 ## Abuse cases
 
-**Inlog abuse case**
+**Inlog abuse case:**
 <img width="939" height="730" alt="image" src="https://github.com/user-attachments/assets/3f9642d7-aecf-402b-bb7c-834aa77e5b55" />
 
 **Abuse case verlof aanvragen:**
@@ -69,13 +69,13 @@
 
 ## Dataflowdiagrammen
 
-dataflow verlofaanvragen:
+**dataflow verlofaanvragen:**
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/4209c9f5-b8ca-4ff8-8cba-4deb89e09017" />
 
-**Dataflow Diagram verlof goedkeuren/afkeuren als manager**
+**Dataflow Diagram verlof goedkeuren/afkeuren als manager:**
 <img width="1491" height="756" alt="Goedkeuren_Afkeuren Manager" src="https://github.com/user-attachments/assets/abcf7da0-1c19-4c10-98e6-3b9b90d3644b" />
 
-** Als werknemer wil ik een reden voor mijn verlof kunnen opgeven, zodat mijn manager weet waarom ik afwezig ben.**
+**Als werknemer wil ik een reden voor mijn verlof kunnen opgeven, zodat mijn manager weet waarom ik afwezig ben.**
 
 <img width="1480" height="541" alt="dfd" src="https://github.com/user-attachments/assets/b366a414-5c03-462b-9ffb-de360ab71b2c" />
 
