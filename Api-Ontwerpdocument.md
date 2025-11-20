@@ -62,6 +62,7 @@ Bij iedere sprint hebben we endpoints bedacht; deze hebben een beschrijving en e
 ---
 
 ## Data Modeling
+<img width="1036" height="450" alt="image" src="https://github.com/user-attachments/assets/c0e648df-94de-41c5-9dec-19419abcd7d4" />
 
 De volgende diagram toont de datamodellen en hun relatie:
 
