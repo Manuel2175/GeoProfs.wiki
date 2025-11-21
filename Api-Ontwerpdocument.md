@@ -30,7 +30,7 @@ Deze endpoints zijn gemaakt om een veilig en goed inlogproces te creëren doormi
 ---
 
 ### Sprint 2 – Verlofaanvragen en Reden Aanvraag Verlof
-Deze endpoints zijn gemaakt om verlof aan te vragen en de aanvragen te verkrijgen ook een specifieke verkrijg je hierbij
+Deze endpoints leggen een basis voor verlofaanvragen met het aanmaken van een aanvraag en het verkrijgen van alle verlofaanvragen die behoren bij een specifieke gebruiker. Daarnaast kan je nu ook een specifieke verlofaanvraag ophalen doormiddel van de id mee te geven in de endpoint.
 | Method | Route | Beschrijving |
 |:--------|:------|:--------------|
 | **POST** | `/user/{user}/verlofaanvraag` | Aanvragen verlof |
@@ -42,8 +42,9 @@ Deze endpoints zijn gemaakt om verlof aan te vragen en de aanvragen te verkrijge
 ## User Stories
 
 ### User Story 1
-**Als gebruiker wil ik een specifieke rol toegewezen krijgen, zodat ik alleen zie en kan wat voor mij van toepassing is.**
-
+****Als gebruiker wil ik een specifieke rol toegewezen krijgen, zodat ik alleen zie en kan wat voor mij van toepassing is.****
+<br>
+Met deze specifieke endpoint worden alle gebruikers opgehaald met daarbij alle informatie van de gebruiker inclusief rol
 | Method | Route | Beschrijving |
 |:--------|:------|:--------------|
 | **GET** | `/user` | Verkrijgen gebruikers met desbetreffende informatie |
@@ -51,8 +52,9 @@ Deze endpoints zijn gemaakt om verlof aan te vragen en de aanvragen te verkrijge
 ---
 
 ### User Story 2
-**Als manager wil ik verlofaanvragen van mijn teamleden kunnen inzien en beoordelen, zodat ik deze kan goedkeuren of afwijzen.**
-
+****Als manager wil ik verlofaanvragen van mijn teamleden kunnen inzien en beoordelen, zodat ik deze kan goedkeuren of afwijzen.****
+<br>
+Met deze userstory staan 3 endpoints centraal de eerste wordt gebruikt om een gebruiker op te halen door in de frontend een gebruiker id mee te geven in de endpoint. De andere 2 endpoints focussen op het goedkeuren en afkeuren van de verlofaanvraag dit wordt gedaan door een update request. De status wordt veranderd naar goedgekeurd of afgekeurd.
 | Method | Route | Beschrijving |
 |:--------|:------|:--------------|
 | **GET** | `/user/{user}` | Verkrijgen personeelsgegevens van specifieke gebruiker |
@@ -61,7 +63,8 @@ Deze endpoints zijn gemaakt om verlof aan te vragen en de aanvragen te verkrijge
 
 ---
 
-## Data Modeling
+## Data Modeling (ERD)
+De erd is gemaakt om een overzicht te krijgen hoe de data is opgeslagen de erd bevat relationships waardoor het een relational database is. De erd bestaat uit 2 tabellen namelijk verlofaanvraag en user. De verlofaanvraag tabel bestaat uit onder andere de status en ook de relatie tot een gebruiker. De user tabel bevat alle basis velden die al gemaakt worden door laravel alleen het verlofsaldo wordt toegevoegd 
 <img width="1036" height="450" alt="image" src="https://github.com/user-attachments/assets/c0e648df-94de-41c5-9dec-19419abcd7d4" />
 
 De volgende diagram toont de datamodellen en hun relatie:
