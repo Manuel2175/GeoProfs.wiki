@@ -8,6 +8,7 @@
 - [Vragen voor productowner GeoProfs BV](#Vragen-voor-productowner-GeoProfs-BV)
 - [Abuse cases](#Abuse-case)
 - [Dataflowdiagramen](#Dataflowdiagramen)
+- [Toelichtingkeuzes](#Toelichtingkeuzes )
 
 ## Groepssamenstelling
 **Stijn Janssen:**
@@ -174,5 +175,50 @@ Elke feature moet af zijn en getest zijn voordat je een pull request mag maken, 
 - Als administrator wil ik een audit trail kunnen inzien, zodat ik kan controleren wie welke acties heeft uitgevoerd in het systeem.  
 - Als medewerker wil ik automatisch op de hoogte worden gebracht van de status van mijn verlofaanvraag, zodat ik direct weet waar ik aan toe ben.  
 
-**Overig:**  
-(nog te bepalen sectie of aanvullingen)
+## Toelichting keuzes 
+
+ 
+
+Inloggen : 
+
+Bij het inloggen maak je meerdere controles voordat je uberhaupt een gebruiker doorlaat. 
+ De flow ziet er ongeveer zo uit: 
+
+Controleren of de gebruiker al is ingelogd 
+ Dit voorkomt dubbele handelingen. Als er bijvoorbeeld al een geldige sessie of token bestaat, hoeft de gebruiker niet opnieuw zijn gegevens in te voeren. 
+ Dit verbetert zowel de gebruikservaring als de performance. 
+
+ 
+
+Gegevens valideren via de API 
+ Zodra iemand inlogt, stuurt de front end de ingevulde gegevens door naar de server. 
+ De front end vertrouwt niet op eigen logica om rechten te bepalen  dat is bewust. 
+ De server bepaalt of de gegevens kloppen, en welke rol daarbij hoort. 
+
+ 
+
+Gebruikers met verschillende rollen naar de juiste omgeving sturen 
+ Denk aan medewerker vs admin. 
+ Een medewerker mag nooit zomaar in een admin dashboard komen, zelfs niet per ongeluk. 
+ Daarom laat je zowel aan de front-end kant als aan de back end kant controles uitvoeren: 
+
+De front end om gebruikerservaring te sturen (bijv de juiste pagina tonen) 
+
+De back end als harde beveiligings laag die ongewenste toegang onmogelijk maakt. 
+
+ 
+
+ 
+
+Verlof aanvragen : 
+
+Dit kan Alec evt nog aanvullen mischien 
+ maar ik kan alvast aangeven. 
+
+Je valideert in de front end al basisdingen zoals verplichte velden. 
+
+Vervolgens stuur je de aanvraag naar de API omdat alleen de server kan bepalen: 
+
+Of de gebruiker verlof mag aanvragen. 
+
+Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
