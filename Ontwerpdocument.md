@@ -181,57 +181,54 @@ Elke feature moet af zijn en getest zijn voordat je een pull request mag maken, 
 
 **Inloggen :**
 
-Bij het inloggen maak je meerdere controles voordat je uberhaupt een gebruiker doorlaat. 
+Bij het inloggen maak je meerdere controles voordat je uberhaupt een gebruiker doorlaat.  
  De flow ziet er ongeveer zo uit: 
 
 1. Controleren of de gebruiker al is ingelogd 
- Dit voorkomt dubbele handelingen. Als er bijvoorbeeld al een geldige sessie of token bestaat, hoeft de gebruiker niet opnieuw zijn gegevens in te voeren. 
+ Dit voorkomt dubbele handelingen. Als er bijvoorbeeld al een geldige sessie of token bestaat, hoeft de gebruiker niet opnieuw zijn gegevens in te voeren.   
  Dit verbetert zowel de gebruikservaring als de performance. 
 
 2. Gegevens valideren via de API 
- Zodra iemand inlogt, stuurt de front end de ingevulde gegevens door naar de server. 
- De front end vertrouwt niet op eigen logica om rechten te bepalen  dat is bewust. 
- De server bepaalt of de gegevens kloppen, en welke rol daarbij hoort. 
+ Zodra iemand inlogt, stuurt de front end de ingevulde gegevens door naar de server.  
+ De front end vertrouwt niet op eigen logica om rechten te bepalen  dat is bewust.  
+ De server bepaalt of de gegevens kloppen, en welke rol daarbij hoort.  
 
-3. Gebruikers met verschillende rollen naar de juiste omgeving sturen 
- Denk aan medewerker vs admin. 
- Een medewerker mag nooit zomaar in een admin dashboard komen, zelfs niet per ongeluk. 
- Daarom laat je zowel aan de front-end kant als aan de back end kant controles uitvoeren: 
+3. Gebruikers met verschillende rollen naar de juiste omgeving sturen
+ Denk aan medewerker vs admin.  
+ Een medewerker mag nooit zomaar in een admin dashboard komen, zelfs niet per ongeluk.  
+ Daarom laat je zowel aan de front-end kant als aan de back end kant controles uitvoeren:  
+    a. De front end om gebruikerservaring te sturen (bijv de juiste pagina tonen)  
+    b. De back end als harde beveiligings laag die ongewenste toegang onmogelijk maakt. 
 
-De front end om gebruikerservaring te sturen (bijv de juiste pagina tonen) 
-
-De back end als harde beveiligings laag die ongewenste toegang onmogelijk maakt. 
-
- 
-
- 
 
 **Verlof aanvragen :**
 
-Dit kan Alec evt nog aanvullen mischien 
+Dit kan Alec evt nog aanvullen mischien  
  maar ik kan alvast aangeven. 
 
 - Je valideert in de front end al basisdingen zoals verplichte velden. 
 
 - Vervolgens stuur je de aanvraag naar de API omdat alleen de server kan bepalen: 
 
-a. Of de gebruiker verlof mag aanvragen. 
+  - Of de gebruiker verlof mag aanvragen. 
 
-b. Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
+  - Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
+
+
 
 **Afdeling inzien als manager :**
 
 De reden dat je eerst controleert op rol + loginstatus is om de gebruiker direct te sturen naar waar hij of zij hoort  dus de flow is:
 1.	Is deze gebruiker ingelogd?
- Zo niet  terug naar de loginpagina.
+ Zo niet  terug naar de loginpagina.  
  Dit voorkomt dat iemand rechtstreeks een URL probeert te openen.
 
 2.	Is deze gebruiker een manager?
- Zo niet  naar het medewerkersdashboard.
+ Zo niet  naar het medewerkersdashboard.  
  Je voorkomt hiermee dat medewerkers schermen zien die niet voor hen bedoeld zijn.
 
-3.	De API opnieuw aanroepen voor correcte gegevens per afdeling
- Dit doe je bewust, omdat:
-a.	Afdelingsinformatie dynamisch is (kan veranderen medewerkers verplaatst, etc).
-b.	Je nooit vertrouwt op lokaal opgeslagen of “oude” data.
-c.	De beveiliging van deze data belangrijk is (alleen een manager mag het zien).
+3.	De API opnieuw aanroepen voor correcte gegevens per afdeling  
+ Dit doe je bewust, omdat:  
+    a.	Afdelingsinformatie dynamisch is (kan veranderen medewerkers verplaatst, etc).   
+    b.	Je nooit vertrouwt op lokaal opgeslagen of “oude” data.  
+    c.	De beveiliging van deze data belangrijk is (alleen een manager mag het zien).  
