@@ -219,7 +219,8 @@ a. Of de gebruiker verlof mag aanvragen.
 
 b. Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
 
-Afdeling inzien als manager :
+**Afdeling inzien als manager :**
+
 De reden dat je eerst controleert op rol + loginstatus is om de gebruiker direct te sturen naar waar hij of zij hoort  dus de flow is:
 1.	Is deze gebruiker ingelogd?
  Zo niet  terug naar de loginpagina.
