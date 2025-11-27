@@ -79,6 +79,7 @@
 **Als werknemer wil ik een reden voor mijn verlof kunnen opgeven, zodat mijn manager weet waarom ik afwezig ben.**
 
 <img width="1480" height="541" alt="dfd" src="https://github.com/user-attachments/assets/b366a414-5c03-462b-9ffb-de360ab71b2c" />
+Deze dataflowdiagram wordt gebruikt voor de user story om de reden aan te geven aan de manager. Als eerste wordt het verlof aangevraagd door de medewerker daarna kan de manager dit bekijken bij een overzicht daarbij ziet hij de reden. Door de desbetreffende reden kan de manager bepalen of het een geldige reden is. Dan keurt hij het goed en veranderd de status naar goedgekeurd. Of de manager vindt de reden niet goed en keurt hem af.
 
 ## Wireframes
 
