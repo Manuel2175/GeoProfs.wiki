@@ -215,9 +215,9 @@ Dit kan Alec evt nog aanvullen mischien
 
 - Vervolgens stuur je de aanvraag naar de API omdat alleen de server kan bepalen: 
 
--- Of de gebruiker verlof mag aanvragen. 
+a. Of de gebruiker verlof mag aanvragen. 
 
---Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
+b. Of de data klopt met bestaande afspraken (bijv saldo, data, overlapping). 
 
 Afdeling inzien als manager :
 De reden dat je eerst controleert op rol + loginstatus is om de gebruiker direct te sturen naar waar hij of zij hoort  dus de flow is:
