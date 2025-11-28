@@ -11,16 +11,39 @@
 
 ---
 
-# Test scenario 1 — Inloggen als medewerker
+## Inleiding
+In dit document staan testscenario’s voor GeoProfs applicatie. 
+Dit is eenVeu.js/Laravel applicatie die ervoor zorgt dat ze verlof aanvragen en saldo’s hiervan allemaal via een applicatie kunnen regelen in plaats van de excel sheets die ze nu handmatig moeten bij houden.
+De gebruiker kan een verzoek invullen voor verlof, hierin komt de duur (datum van---tot datum). Dan kan een manager het verzoek inzien en goed keuren of afkeuren. Ook kunen managers zien wie wanneer verlof heeft in een overzichtje.
 
-## Meta-info
+Met deze testscenario’s kan je controleren of alles goed werkt.
+Denk aan dingen zoals: laad de juiste informatie? Werken de api calls correct? Loopt alles zowel aan de voorkant en achterkant goed?
+Je test de belangrijkste functies, zodat je zeker weet dat de app duidelijk, snel en betrouwbaar is voordat het live mag .
+
+Voor het testen werk je in de volgende omgeving:
+Het is een vue/laravel project in dit geval gebruiken we de jetbrains intellj en phpstorm code editor voor gemakkelijk testen.
+De betrokkenen in dit geval is alleen ons groepje als tester en de tech stack waarmee je werkt is het volgende, Vue.js, Laravel, Tailwind.
+
+ **Doelstellingen en acceptatiecriteria**
+- De testen uit dit document zijn voor 80% geslaagd
+- De post content wordt zonder fouten weergegeven
+- De UI/UX voelt vanzelfsprekend en je hoeft niet te veel rond te zoeken
+- De database calls worden correct gemaakt
+
+De applicatie mag dus gemergd worden wanneer:  
+80% van de tests uit dit document is geslaagd,  
+De doelstellingen ALLEMAAL zijn behaald,  
+Er geen ernstige errors zijn,  
+
+
+## Test scenario 1 — Inloggen als medewerker
+
 | **Test case ID: 1** | **Prioriteit:** |
 | --- | --- |
 | **Pre-condition:** Je bevindt je op de homepagina | **Test uitgevoerd door:** Angelo |
 | **Test case title:** Inloggen als medewerker | **Test uitgevoerd op:** - |
 | **Test case description:** Je gaat inloggen als medewerker en ziet je persoonlijke dashboard | **Test status:** Geslaagd |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 |---|---|---|---|---|---|---|
 | 1 | Gebruiker klikt op de knop in de header "Login" | Gebruiker wordt verwezen naar de loginpagina | - | Volgens verwachting | Passed | De login button verwijst naar de loginpagina |
@@ -30,16 +53,14 @@
 
 ---
 
-# Test scenario 2 — Inloggen met fout wachtwoord
+## Test scenario 2 — Inloggen met fout wachtwoord
 
-## Meta-info
 | **Test case ID: 2** | **Prioriteit:** |
 | --- | --- |
 | **Pre-condition:** Je bevindt je op de inlogpagina | **Test uitgevoerd door:** Angelo |
 | **Test case title:** Inloggen met fout wachtwoord | **Test uitgevoerd op:** - |
 | **Test case description:** Gebruiker geeft een fout wachtwoord op en hoort een foutmelding te zien | **Test status:** Geslaagd |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 |---|---|---|---|---|---|---|
 | 1 | Gebruiker vult gebruikersnaam in | Veld wordt zonder problemen ingevuld | TestUser | Volgens verwachting | Passed | Veld werkt correct |
@@ -48,16 +69,14 @@
 
 ---
 
-# Test scenario 3 — Verlof verzoek aanvragen
+## Test scenario 3 — Verlof verzoek aanvragen
 
-## Meta-info
 | **Test case ID: 3** | **Prioriteit:** |
 | --- | --- |
 | **Pre-condition:** Je bevindt je ingelogd op het dashboard | **Test uitgevoerd door:** |
 | **Test case title:** Verlof aanvragen | **Test uitgevoerd op:** |
 | **Test case description:** Je gaat een simpel verzoek voor verlof aanvragen | **Test status:** |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 |---|---|---|---|---|---|---|
 | 1 | Gebruiker klikt op "verlof" | Verlof pop-up venster verschijnt | - | Passed | Veld werkt correct |
@@ -68,16 +87,14 @@
 
 ---
 
-# Test scenario 4 — Verlof verzoek fout invoeren
+## Test scenario 4 — Verlof verzoek fout invoeren
 
-## Meta-info
 | **Test case ID: 4** | **Prioriteit:** |
 | --- | --- |
 | **Pre-condition:** Je bevindt je ingelogd op het dashboard | **Test uitgevoerd door:** |
 | **Test case title:** Verlof aanvragen met foutieve invoer | **Test uitgevoerd op:** |
 | **Test case description:** Je gaat een verlofverzoek fout invoeren | **Test status:** |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Gebruiker klikt op "verlof" | Verlof pop-up venster verschijnt | - | - | Passed | Veld werkt correct |
@@ -88,16 +105,14 @@
 
 ---
 
-# Test scenario 5 — Manager permissies
+## Test scenario 5 — Manager permissies
 
-## Meta-info
 | **Test case ID: 5** | **Prioriteit:** 1 |
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als manager | **Test uitgevoerd door:**<br>**Test geschreven door:** Manuel Raaijmakers |
 | **Test case title:** Manager permissies | **Test uitgevoerd op:** . |
 | **Test case description:** Controleren of een manager toegang heeft tot goed/afkeuren van verlof | **Test status:** Niet uitgevoerd |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Manager klikt op verlofverzoek | Dashboard toont opties voor goed/afkeuren | Seeded verlof lijst | - | Passed | Dashboard toont volledige manager functionaliteiten |
@@ -106,16 +121,14 @@
 
 ---
 
-# Test scenario 6 — Werknemer permissies
+## Test scenario 6 — Werknemer permissies
 
-## Meta-info
 | **Test case ID: 6** | **Prioriteit:** 1 |
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als werknemer | **Test uitgevoerd door:**<br>**Test geschreven door:** Manuel Raaijmakers |
 | **Test case title:** Werknemer permissies | **Test uitgevoerd op:** . |
 | **Test case description:** Controleren dat werknemer geen manager acties kan doen | **Test status:** Niet uitgevoerd |
 
-## Teststappen
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Gebruiker bekijkt eigen verlofaanvragen | Gebruiker ziet alleen eigen aanvragen, zonder manager-opties | Test verlofaanvraag | - | Passed | Werknemer ziet geen manager-functionaliteiten |
