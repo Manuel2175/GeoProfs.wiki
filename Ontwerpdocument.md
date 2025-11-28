@@ -59,12 +59,15 @@
 
 ## Abuse cases
 
+### Sprint 1
 **Inlog abuse case:**
 <img width="939" height="730" alt="image" src="https://github.com/user-attachments/assets/3f9642d7-aecf-402b-bb7c-834aa77e5b55" />
 
+### Sprint 2
 **Abuse case verlof aanvragen:**
 <img width="939" height="702" alt="image" src="https://github.com/user-attachments/assets/7a84bfc3-cdcb-4c66-a202-1adb31adf91f" />
 
+### Sprint 3
 **Abuse case rollen:**
 <img width="1420" height="820" alt="Abuse Case Rollen" src="https://github.com/user-attachments/assets/9b51d104-0394-4b43-89c5-13a46b5c61de" />
 
