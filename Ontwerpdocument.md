@@ -62,15 +62,43 @@
 ### Sprint 1
 **Inlog abuse case:**
 <img width="939" height="730" alt="image" src="https://github.com/user-attachments/assets/3f9642d7-aecf-402b-bb7c-834aa77e5b55" />
+Het abuse-case-diagram voor het inlogsysteem toont verschillende potentiële dreigingen, zoals brute-force-aanvallen, bots en SQL-injecties. Voor deze kwetsbaarheden zijn passende mitigerende maatregelen opgenomen:
 
+Na vijf mislukte inlogpogingen wordt het account tijdelijk geblokkeerd. Dit beperkt de kans op succesvolle brute-force-aanvallen.
+
+Alle gebruikersinput wordt strikt gevalideerd en geparametriseerd verwerkt, waardoor SQL-injecties worden voorkomen.
+
+Door deze maatregelen is het systeem beter beschermd tegen geautomatiseerde bots en manipulatie van invoer.
 ### Sprint 2
 **Abuse case verlof aanvragen:**
 <img width="939" height="702" alt="image" src="https://github.com/user-attachments/assets/7a84bfc3-cdcb-4c66-a202-1adb31adf91f" />
+Het abuse-case-diagram voor het verlofaanvraagsysteem identificeert meerdere kwetsbaarheden en misbruikscenario’s:
 
+Meer verlof aanvragen dan het beschikbare saldo.
+Dit kan leiden tot ongeautoriseerde afwezigheden of fouten in de planning.
+
+Verlof aanvragen voor data in het verleden.
+Dit kan worden misbruikt om registraties te manipuleren of verantwoording te ontwijken.
+
+Onvoldoende toegangsrechten (permissies).
+
+Een medewerker mag uitsluitend zijn eigen aanvragen en saldo inzien.
+
+Een manager moet een volledig overzicht kunnen zien van alle medewerkers binnen zijn eigen afdeling, maar niet daarbuiten.
+
+Deze kwetsbaarheden worden gemitigeerd door regels voor datavalidatie (zoals datumcontrole en saldochecks) en een strikt autorisatiemodel dat op rol- en afdelingsniveau bepaalt welke informatie zichtbaar en wijzigbaar is.
 ### Sprint 3
 **Abuse case rollen:**
 <img width="1420" height="820" alt="Abuse Case Rollen" src="https://github.com/user-attachments/assets/9b51d104-0394-4b43-89c5-13a46b5c61de" />
+De abuse-case voor rollen en autorisatie toont hoe misbruik kan ontstaan wanneer gebruikers meer gegevens kunnen bekijken dan waarvoor zij geautoriseerd zijn. Om dit te voorkomen wordt in het systeem een middleware-laag toegepast die bij iedere aanvraag controleert welke rol de gebruiker heeft. Deze rol bepaalt strikt welke gegevens zichtbaar zijn:
 
+Werknemer: kan uitsluitend eigen verlofaanvragen en saldo bekijken.
+
+Manager: kan verlofaanvragen zien van alle medewerkers binnen de eigen afdeling, naast de eigen gegevens.
+
+HR: heeft toegang tot alle verlofaanvragen binnen de organisatie.
+
+Door deze centrale rolcontrole in de middleware wordt voorkomen dat gebruikers gevoelige gegevens van anderen kunnen inzien of manipuleren.
 ## Dataflowdiagrammen
 
 **dataflow verlofaanvragen:**
