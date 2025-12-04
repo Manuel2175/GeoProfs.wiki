@@ -64,9 +64,8 @@ Met deze userstory staan 3 endpoints centraal de eerste wordt gebruikt om een ge
 ---
 
 ## Data Modeling (ERD)
-De erd is gemaakt om een overzicht te krijgen hoe de data is opgeslagen de erd bevat relationships waardoor het een relational database is. De erd bestaat uit 2 tabellen namelijk verlofaanvraag en user. De verlofaanvraag tabel bestaat uit onder andere de status en ook de relatie tot een gebruiker. De user tabel bevat alle basis velden die al gemaakt worden door laravel alleen het verlofsaldo wordt toegevoegd 
-<img width="1036" height="450" alt="image" src="https://github.com/user-attachments/assets/c0e648df-94de-41c5-9dec-19419abcd7d4" />
-
+De erd is gemaakt om een overzicht te krijgen hoe de data is opgeslagen de erd bevat relationships waardoor het een relational database is. De erd bestaat uit 2 tabellen namelijk verlofaanvraag en user. De verlofaanvraag tabel bestaat uit onder andere de status en ook de relatie tot een gebruiker. De user tabel bevat alle basis velden die al gemaakt worden door laravel alleen het verlofsaldo wordt toegevoegd. Het rooster_user tabel is een koppeltabel om ervoor te zorgen dat een weekrooster gekoppeld wordt aan een gebruiker door deze koppeling ligt er een belongstomany relatie tussen deze 2 tabellen. Het rooster_week tabel bevat het weeknummer en een has_many relatie tussen rooster_dag tabel waardoor alle dagen in de week zitten. Door de koppeltabel is de gebruiker al automatisch gekoppeld aan het rooster wat handig en efficiënt werkt. De rooster dag tabel bevat een belongs_to relatie die ervoor zorgt dat de tabel behoort tot een week. De tabel bevat ochtend en middag dit wordt aanwezig of afwezig (true/false) op basis van goedgekeurd verlof. Ook heeft het een kolom waarin staat welke dag het is.
+<img width="1880" height="697" alt="Erd geoprofs (1)" src="https://github.com/user-attachments/assets/4b91516f-d430-44c5-92ea-d4b48de9df15" />
 De volgende diagram toont de datamodellen en hun relatie:
 
 **Relatie:**  
