@@ -99,6 +99,19 @@ Manager: kan verlofaanvragen zien van alle medewerkers binnen de eigen afdeling,
 HR: heeft toegang tot alle verlofaanvragen binnen de organisatie.
 
 Door deze centrale rolcontrole in de middleware wordt voorkomen dat gebruikers gevoelige gegevens van anderen kunnen inzien of manipuleren.
+### Sprint 4
+**Abuse case afdeling overzien:**
+<img width="1347" height="670" alt="AngeloDFD()goed" src="https://github.com/user-attachments/assets/c52470a6-d999-4554-9fab-d0d4c289c7aa" />
+De abuse-case voor afdeling overzien toont hoe misbruik kan ontstaan wanneer gebruikers meer gegevens kunnen bekijken dan waarvoor zij geautoriseerd zijn. Om dit te voorkomen wordt in het systeem een check gedaan die bij iedere aanvraag controleert welke rol de gebruiker heeft. Deze rol bepaalt strikt welke gegevens zichtbaar zijn:
+
+Werknemer: kan uitsluitend eigen rooster zien en bezetting van eigen afdeling saldo bekijken.
+
+Manager: kan alles zien van iedereen binnen zijn/haar afdeling en enkel de roosters van externe afdelingen, naast de eigen gegevens.
+
+HR: heeft toegang tot alles binnen de organisatie.
+
+Door deze check uit te voerek voorkom je dat gebruikers gevoelige gegevens van anderen kunnen inzien of manipuleren.
+
 ## Dataflowdiagrammen
 
 **dataflow verlofaanvragen:**
