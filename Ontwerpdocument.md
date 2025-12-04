@@ -120,6 +120,12 @@ Door deze check uit te voerek voorkom je dat gebruikers gevoelige gegevens van a
 **Dataflow Diagram verlof goedkeuren/afkeuren als manager:**
 <img width="1491" height="756" alt="Goedkeuren_Afkeuren Manager" src="https://github.com/user-attachments/assets/abcf7da0-1c19-4c10-98e6-3b9b90d3644b" />
 Het verlof goedkeuren/afkeuren kan alleen gedaan worden door een manager, waarbij de pagina als eerste de aangevraagde verloven ophaalt uit de verlofs_aanvraags tabel in de database samen met de users om persoonsgegevens te laten zien. Nadat dat opgehaald wordt dan wordt het teruggegeven aan de manager, waar de manager verder een specifieke aanvraag kan selecteren en de keuze heeft om hem goed of af te keuren. Bij het afkeuren heb je een optionele optie om een reden mee te geven, maar beide worden uiteindelijk naar de verlofs_aanvraags tabel gestuurd met een aangepaste status. Als laatste wordt de veranderde status teruggegeven bij het ophalen van de data, zodat de pagina update en je alleen de verloven kan zien met aangevraagd als status.  
+
+**dataflow inloggen:**
+<img width="1347" height="670" alt="AngeloDFD()goed" src="https://github.com/user-attachments/assets/486d116c-9432-427c-a1a0-02c6d05aab6e" />
+De dataflow diagram voor inloggen gaat door alle stappen heen. hier zie je dat een verzoek altijd voor authorisatie langs de database afkomt.
+En dan pas de volgende stappen mag zetten en verder gaat controleren op de user en eventuele rollen / permissies.
+Is je inlog foutief? Dan ga je ook niet verder de stappen of site in en keer je gelijk terug naar de start van de login cyclus.
   
 **Als werknemer wil ik een reden voor mijn verlof kunnen opgeven, zodat mijn manager weet waarom ik afwezig ben.**
 
