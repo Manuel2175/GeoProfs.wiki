@@ -123,7 +123,7 @@ Er geen ernstige errors zijn,
 
 ## Test scenario 6 — Werknemer permissies
 
-| **Test case ID: 6** | **Prioriteit:** 1 |
+| **Test case ID: 6** | **Prioriteit:** |
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als werknemer | **Test uitgevoerd door:**<br>**Test geschreven door:** Manuel Raaijmakers |
 | **Test case title:** Werknemer permissies | **Test uitgevoerd op:** . |
@@ -133,3 +133,19 @@ Er geen ernstige errors zijn,
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Gebruiker bekijkt eigen verlofaanvragen | Gebruiker ziet alleen eigen aanvragen, zonder manager-opties | Test verlofaanvraag | - | Passed | Werknemer ziet geen manager-functionaliteiten |
 
+---
+
+## Test scenario 7 — Ophalen van een weekrooster
+
+| **Test case ID: 7** | **Prioriteit:** 1 |
+| --- | --- |
+| **Pre-condition:** Je bent ingelogd als werknemer | **Test uitgevoerd door:**<br>**Test geschreven door:** Alec Peters |
+| **Test case title:** Weekrooster Ophalen | **Test uitgevoerd op:** . |
+| **Test case description:** Het rooster wordt opgehaald en toont het totale aantal werknemers, aantal op kantoor en aantal op verlof | **Test status:** Niet uitgevoerd |
+
+| **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Werknemer gaat naar de homepagina | Pagina toont agenda met aan- en afwezigheid | - | - | - | Pagina toont agenda met alle belangrijke informatie (werknemers, aanwezig, afwezig) |
+| 2 | Werknemer klikt op > naast het weeknummer | Weeknummer wordt met 1 verhoogd en de agenda veranderd naar de volgende week | - | - | - | Weeknummer + 1 en gaat naar volgende week |
+| 3 | Werknemer klikt op < naast het weeknummer | Weeknummer wordt met 1 verminderd en de agenda veranderd naar de vorige week | - | - | - | Weeknummer - 1 en gaat naar vorige week |
+| 4 | Werknemer gaat naar week 1 en klikt op < naast het weeknummer | DE knop is grijs en werkt niet | - | - | - | Je kan niet naar een week lager dan week 1 gaan |
