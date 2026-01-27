@@ -149,3 +149,21 @@ Er geen ernstige errors zijn,
 | 2 | Werknemer klikt op > naast het weeknummer | Weeknummer wordt met 1 verhoogd en de agenda veranderd naar de volgende week | - | - | - | Weeknummer + 1 en gaat naar volgende week |
 | 3 | Werknemer klikt op < naast het weeknummer | Weeknummer wordt met 1 verminderd en de agenda veranderd naar de vorige week | - | - | - | Weeknummer - 1 en gaat naar vorige week |
 | 4 | Werknemer gaat naar week 1 en klikt op < naast het weeknummer | DE knop is grijs en werkt niet | - | - | - | Je kan niet naar een week lager dan week 1 gaan |
+
+---
+
+## Test scenario 8 — Notificatie bij verlofaanvraag
+
+| **Test case ID: 8** | **Prioriteit:** 1 |
+| --- | --- |
+| **Pre-condition:** Je bent ingelogd op een manager/admin account | **Test uitgevoerd door:** Stijn Janssen |
+| **Test case title:** Notificatie verlofaanvraag | **Test uitgevoerd op:** . |
+| **Test case description:** Een notificatie ontvangen dat er een verlofaanvraag aangevraagd is. | **Test status:**  |
+
+| **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Systeem initialiseert testomgeving en "faked" de notificatie-server | Systeem is klaar om notificaties af te vangen zonder ze echt te versturen | Notification::fake() | - | - | Notificaties worden niet echt verzonden naar externe diensten (zoals mail) |
+| 2 | Er wordt een beheerder (Admin) en een medewerker (User) aangemaakt | Beiden zijn aanwezig in de database met de correcte rollen en saldo's | Admin (saldo 20), Gebruiker (saldo 5) | - | - | Rollen zijn correct toegewezen |
+| 3 | De medewerker dient een verlofaanvraag in voor een specifieke periode | De aanvraag wordt opgeslagen met de status 'aangevraagd' | 04-12-2025 t/m 05-12-2025, reden: ziekte | - | - | Aanvraag is succesvol aangemaakt in de database |
+| 4 | Het systeem verstuurt de notificatie naar de beheerder | De admin ontvangt een notificatie gekoppeld aan de zojuist gemaakte aanvraag | VerlofAangevraagdNotification | - | - | Je kan niet De notificatie moet exact naar de juiste Admin-gebruiker gaannaar een week lager dan week 1 gaan |
+| 5 | Controleer of de notificatie de juiste data bevat | De notificatie bevat het ID van de specifieke verlofaanvraag van stap 3 | VerlofAanvraag ID match | - | - | De data in de notificatie komt 100% overeen met de aanvraag |
