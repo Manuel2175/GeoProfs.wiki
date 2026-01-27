@@ -8,12 +8,12 @@
 ---
 
 ## Inleiding
-In dit document staan testscenario’s voor GeoProfs applicatie. 
+In dit document staan testscenario’s voor de GeoProfs applicatie. 
 Dit is een Vue.js/Laravel applicatie die ervoor zorgt dat ze verlof aanvragen en saldo’s hiervan allemaal via een applicatie kunnen regelen in plaats van de excel sheets die ze nu handmatig moeten bij houden.
-De gebruiker kan een verzoek invullen voor verlof, hierin komt de duur (datum van---tot datum). Dan kan een manager het verzoek inzien en goed keuren of afkeuren. Ook kunen managers zien wie wanneer verlof heeft in een overzichtje.
+De gebruiker kan een verzoek invullen voor verlof, hierin komt de duur (datum van---tot datum). Dan kan een manager het verzoek inzien en goedkeuren of afkeuren. Ook kunen managers zien wie wanneer verlof heeft in een overzichtje.
 
 Met deze testscenario’s kan je controleren of alles goed werkt.
-Denk aan dingen zoals: laad de juiste informatie? Werken de api calls correct? Loopt alles zowel aan de voorkant en achterkant goed?
+Denk aan dingen zoals: laad de juiste informatie? Werken de api calls correct? Loopt alles aan beide de front-end en backend goed?
 Je test de belangrijkste functies, zodat je zeker weet dat de app duidelijk, snel en betrouwbaar is voordat het live mag .
 
 Voor het testen werk je in de volgende omgeving:
@@ -71,7 +71,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bevindt je ingelogd op het dashboard | **Test uitgevoerd door:** |
 | **Test case title:** Verlof aanvragen | **Test uitgevoerd op:** |
-| **Test case description:** Je gaat een simpel verzoek voor verlof aanvragen | **Test status:** |
+| **Test case description:** Je gaat een simpel verzoek voor verlof aanvragen | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 |---|---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bevindt je ingelogd op het dashboard | **Test uitgevoerd door:** |
 | **Test case title:** Verlof aanvragen met foutieve invoer | **Test uitgevoerd op:** |
-| **Test case description:** Je gaat een verlofverzoek fout invoeren | **Test status:** |
+| **Test case description:** Je gaat een verlofverzoek fout invoeren | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -107,7 +107,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als manager | **Test uitgevoerd door:**<br>**Test geschreven door:** Manuel Raaijmakers |
 | **Test case title:** Manager permissies | **Test uitgevoerd op:** . |
-| **Test case description:** Controleren of een manager toegang heeft tot goed/afkeuren van verlof | **Test status:** Niet uitgevoerd |
+| **Test case description:** Controleren of een manager toegang heeft tot goed/afkeuren van verlof | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als werknemer | **Test uitgevoerd door:**<br>**Test geschreven door:** Manuel Raaijmakers |
 | **Test case title:** Werknemer permissies | **Test uitgevoerd op:** . |
-| **Test case description:** Controleren dat werknemer geen manager acties kan doen | **Test status:** Niet uitgevoerd |
+| **Test case description:** Controleren dat werknemer geen manager acties kan doen | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd als werknemer | **Test uitgevoerd door:**<br>**Test geschreven door:** Alec Peters |
 | **Test case title:** Weekrooster Ophalen | **Test uitgevoerd op:** . |
-| **Test case description:** Het rooster wordt opgehaald en toont het totale aantal werknemers, aantal op kantoor en aantal op verlof | **Test status:** Niet uitgevoerd |
+| **Test case description:** Het rooster wordt opgehaald en toont het totale aantal werknemers, aantal op kantoor en aantal op verlof | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ Er geen ernstige errors zijn,
 | --- | --- |
 | **Pre-condition:** Je bent ingelogd op een manager/admin account | **Test uitgevoerd door:** Stijn Janssen |
 | **Test case title:** Notificatie verlofaanvraag | **Test uitgevoerd op:** . |
-| **Test case description:** Een notificatie ontvangen dat er een verlofaanvraag aangevraagd is. | **Test status:**  |
+| **Test case description:** Een notificatie ontvangen dat er een verlofaanvraag aangevraagd is. | **Test status:** Geslaagd |
 
 | **Stap #** | **Test stap** | **Verwacht resultaat** | **Test Data** | **Werkelijk resultaat** | **Status** | **Acceptatiecriteria** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -163,3 +163,8 @@ Er geen ernstige errors zijn,
 | 3 | De medewerker dient een verlofaanvraag in voor een specifieke periode | De aanvraag wordt opgeslagen met de status 'aangevraagd' | 04-12-2025 t/m 05-12-2025, reden: ziekte | Passed | - | Aanvraag is succesvol aangemaakt in de database |
 | 4 | Het systeem verstuurt de notificatie naar de beheerder | De admin ontvangt een notificatie gekoppeld aan de zojuist gemaakte aanvraag | VerlofAangevraagdNotification | Passed | - | Je kan niet De notificatie moet exact naar de juiste Admin-gebruiker gaannaar een week lager dan week 1 gaan |
 | 5 | Controleer of de notificatie de juiste data bevat | De notificatie bevat het ID van de specifieke verlofaanvraag van stap 3 | VerlofAanvraag ID match | Passed | - | De data in de notificatie komt 100% overeen met de aanvraag |
+
+---
+
+## Conclusie
+De testen zijn met 100% geslaagd, wat betekent dat alle branches gemerged mogen worden. De voorafgestelde eis van 80% geslaagd is hiermee behaald.
