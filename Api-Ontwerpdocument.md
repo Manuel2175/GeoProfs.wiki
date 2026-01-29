@@ -104,9 +104,17 @@ Een *Verlofaanvraag* **behoort toe aan** één *User* (BelongsTo-relatie).
 
 ### Eigen Middleware’s
 
-| Naam | Beschrijving | Error(s) | Condities | Acties |
-|:------|:--------------|:-----------|:-------------|:------------|
-| **checkRole** | Gebruiker wordt gecontroleerd of hij/zij een rol heeft (admin, HR, manager) | Restricted access error | 1. Gebruiker moet authenticated zijn.<br>2. Gebruiker moet rol (admin, HR, manager) hebben. | Gebruiker krijgt desbetreffende route niet te zien zodra één of meerdere condities niet kloppen. |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Naam | Beschrijving | Error(s) | Condities | Acties
+-- | -- | -- | -- | --
+checkRole | Controleert of de gebruiker de juiste rol heeft (admin, HR of manager) | Restricted access error (403) | 1. Gebruiker moet authenticated zijn.2. Gebruiker moet minimaal één geldige rol hebben (admin, HR of manager). | Indien één of meerdere condities niet kloppen, krijgt de gebruiker geen toegang tot de betreffende route.
+checkManagement | Controleert of de gebruiker bevoegd is om managementfunctionaliteiten te gebruiken | Restricted access error (403) | 1. Gebruiker moet authenticated zijn.2. Gebruiker moet manager of HR zijn. | Indien de gebruiker niet voldoet aan de condities, wordt toegang tot managementroutes geweigerd.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ---
 
